@@ -1,0 +1,33 @@
+.contenedor{
+  height: 400px;
+  width:400px;
+  background-color:pink;
+  position:relative;
+  padding:20px;
+  margin:auto;
+}
+.caja1{
+  height:100px;
+  width:300px;
+  background-color: lime;
+}
+.caja2{
+ height:50px;
+  width:100px;
+  background-color: yellow;
+  position:absolute;
+  top:40px;
+  float:left;
+  
+}
+  .caja3{
+ height:50px;
+  width:100px;
+  background-color: blue;
+  float:left;
+  }
+  .caja4{
+ height:100px;
+  width:300px;
+  background-color: red
+  }
